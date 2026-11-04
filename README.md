@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>MA Qi (马琦)</strong><br>
-  Incoming M.A. Student in Computational Linguistics, <a href="https://www.cl.uni-heidelberg.de/english/">Heidelberg University</a>
+  M.A. Student in Computational Linguistics, <a href="https://www.cl.uni-heidelberg.de/english/">Heidelberg University</a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## 🧠 About
 
-I will join the **M.A. in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/) in the **winter semester 2026/27**. I currently work as a research assistant at the Cognomics Lab, [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm).
+I am a first-year **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), where I started in the **winter semester 2026/27**. From Jul 2025 to Oct 2026, I worked as a research assistant at the Cognomics Lab, [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm).
 
 I work at the intersection of computational neuroscience, structural neuroimaging, brain hemispheric lateralization, and generative modeling. I build reproducible research workflows and software for interpretable neuroimaging analysis.
 
@@ -29,7 +29,6 @@ Computational neuroscience, structural MRI, hemispheric asymmetry, cross-hemisph
 
 - **[Cross-Hemisphere Reconstruction-Derived Neuroanatomical Specificity in Schizophrenia](https://mqqq333.github.io/#research)**: Multicenter structural MRI analysis of 948 participants across five sites using ANS and RNS. The study examines multiscale group differences, clinical and cognitive associations, and disease classification; the manuscript is **in preparation**.
 - **Cross-hemisphere reconstruction and handedness**: Evaluating whether reconstruction residuals capture distributed structural information related to handedness beyond conventional gray-matter asymmetry indices. **In preparation.**
-- **Operator-corrector validation of residual measures**: Testing operator-corrected residual measures across demographic, behavioral, and disease-related settings. **In preparation.**
 
 ## 🛠️ Selected Projects
 
@@ -53,7 +52,7 @@ I write about brain science, computational neuroscience, NeuroAI, research tools
 
 ## 🎓 Education and Skills
 
-- **[Heidelberg University](https://www.cl.uni-heidelberg.de/english/)**, M.A. in Computational Linguistics (incoming, winter semester 2026/27).
+- **[Heidelberg University](https://www.cl.uni-heidelberg.de/english/)**, M.A. in Computational Linguistics (Oct 2026–Present).
 - **[Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm)**, B.S. in Psychology (2021-2025).
 - **TOEFL iBT:** 5/6 (100/120).
 - Python, PyTorch, machine learning, deep learning, structural and task-fMRI analysis, neuroimaging visualization, statistical modeling, reproducible research software, Git/GitHub, and LaTeX.
