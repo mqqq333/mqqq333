@@ -17,7 +17,7 @@
 
 ## 🧠 About
 
-I am a first-year **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), where I started in the **winter semester 2026/27**. From Jul 2025 to Oct 2026, I worked as a research assistant at the Cognomics Lab, [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm).
+I am a first-year **M.A. student in Computational Linguistics** at [Heidelberg University](https://www.cl.uni-heidelberg.de/english/), where I started in the **winter semester 2026/27**. I received my **B.S. in Psychology** from [Zhejiang University](http://www.psych.zju.edu.cn/psychen/main.htm) in 2025. From Jul 2025 to Oct 2026, I worked as a research assistant at the Cognomics Lab, Zhejiang University.
 
 I work at the intersection of computational neuroscience, structural neuroimaging, brain hemispheric lateralization, and generative modeling. I build reproducible research workflows and software for interpretable neuroimaging analysis.
 
